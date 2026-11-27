@@ -1,0 +1,9 @@
+﻿# Configuration de connexion au serveur
+sftp.json
+
+# Fichiers temporaires
+*.tmp
+*.log
+
+# Paramètres locaux
+.vscode/
